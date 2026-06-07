@@ -1,0 +1,20 @@
+# Python bytecode (Archivos compilados)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Configuraciones de editores (VS Code / PyCharm)
+.vscode/
+.idea/
+
+# Archivos de log y temporales
+*.log
+.env
+service_account.json
+*logs/
